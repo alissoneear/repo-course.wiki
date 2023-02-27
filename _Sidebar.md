@@ -1,1 +1,1 @@
-* [Site da Empresa] (https://balta.io)
+* [Site da Empresa](https://balta.io)
